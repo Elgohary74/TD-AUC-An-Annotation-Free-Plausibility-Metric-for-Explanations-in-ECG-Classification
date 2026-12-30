@@ -19,6 +19,7 @@ Official code repository for **“TD-AUC: An Annotation-Free Plausibility Metric
 │   └── run_revision_suite.py # CLI runner for zero-retraining analyses + optional targeted GPU checks
 ├── notebooks/
 │   ├── ECG_XAI_Benchmark.ipynb          # Modular Colab notebook backed by src/
+│   ├── ECG_XAI_Benchmark_modified.ipynb # 100% self-contained Colab notebook with all peer-review modifications inline
 │   ├── ECG_XAI_Benchmark_original.ipynb # Original self-contained benchmark notebook
 │   ├── ECG_XAI_full_pipeline.ipynb      # Original lead-consistent full pipeline notebook
 │   ├── full_piepline_modified.ipynb     # Modified full pipeline notebook with Section 12 peer-review revision suite
