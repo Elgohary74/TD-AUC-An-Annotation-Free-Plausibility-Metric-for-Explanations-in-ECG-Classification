@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, checkpoints, and run outputs
+data/
+lcp_runs/
+runs/
+outputs/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.csv
+*.zip
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
