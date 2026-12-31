@@ -18,12 +18,13 @@ Official code repository for **“TD-AUC: An Annotation-Free Plausibility Metric
 ├── scripts/
 │   └── run_revision_suite.py # CLI runner for zero-retraining analyses + optional targeted GPU checks
 ├── notebooks/
-│   ├── ECG_XAI_Benchmark.ipynb          # Modular Colab notebook backed by src/
-│   ├── ECG_XAI_Benchmark_modified.ipynb # 100% self-contained Colab notebook with all peer-review modifications inline
-│   ├── ECG_XAI_Benchmark_original.ipynb # Original self-contained benchmark notebook
-│   ├── ECG_XAI_full_pipeline.ipynb      # Original lead-consistent full pipeline notebook
-│   ├── full_piepline_modified.ipynb     # Modified full pipeline notebook with Section 12 peer-review revision suite
-│   └── paper_figures_fixed.ipynb        # IEEE print-ready figure regeneration notebook
+│   ├── ECG_XAI_Revision_All_In_One.ipynb # Single 100% self-contained Colab notebook covering ALL R1 & R2 comments
+│   ├── ECG_XAI_Benchmark.ipynb           # Modular Colab notebook backed by src/
+│   ├── ECG_XAI_Benchmark_modified.ipynb  # Self-contained benchmark notebook with peer-review Run 5 inline
+│   ├── ECG_XAI_Benchmark_original.ipynb  # Original self-contained benchmark notebook
+│   ├── ECG_XAI_full_pipeline.ipynb       # Original lead-consistent full pipeline notebook
+│   ├── full_piepline_modified.ipynb      # Modified full pipeline notebook with Section 12 peer-review revision suite
+│   └── paper_figures_fixed.ipynb         # IEEE print-ready figure regeneration notebook
 ├── requirements.txt
 └── .gitignore
 ```
