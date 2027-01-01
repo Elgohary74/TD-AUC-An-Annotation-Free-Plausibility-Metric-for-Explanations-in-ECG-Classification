@@ -146,6 +146,11 @@ KernelSHAP (10 models) & excl\_SA\_Transformer & 9 & 0.500 & 0.170 & [-0.27, 0.9
 \end{table}
 
 \section*{S8. 2$\times$2 faithfulness ablation, within-model/MixedLM statistics, and lead-level ROAR}
+\begin{figure}[h]
+\centering
+\genfig{supp_fig_roar_ablation.pdf}{0.98\textwidth}{5.0cm}
+\caption{Visual summary of Section~S8. (a)~Full 2$\times$2 MI-only lead-deletion ablation ($n_\mathrm{rand}=20$) across generic methods and the input-energy control, showing how signed zero-filling inflates zero-masking perturbation methods whereas magnitude-ranked NORM replacement (LDG$^*$) aligns with territory concordance. (b)~FCN-only lead-level Remove-and-Retrain (ROAR), confirming that removing top-4/6 Saliency-ranked leads induces the largest retrained MI AUC drop.}
+\end{figure}
 \begin{table}[h]
 \centering
 \footnotesize
@@ -202,6 +207,11 @@ Leads removed ($k$) & Saliency & IG & LIME & Random \\
 
 \section*{S9. Multi-init randomization, perturbation sanity, wrong-class, shuffled-label, and CD controls}
 In the shuffled-label control (FCN trained with randomly permuted MI training labels; test MI AUC $= 0.695$), TD-AUC$_\mathrm{MI}$ drops to 0.570 (Saliency), 0.583 (Grad$\times$Input), 0.559 (IG), and 0.675 (SmoothGrad), vs.\ 0.80--0.98 for the trained FCN. Across all 78 model--method pairs, 88.5\% (69/78) exceed the 1,000-draw label-permutation null under Benjamini--Hochberg FDR ($q < 0.05$).
+\begin{figure}[h]
+\centering
+\genfig{supp_fig_controls.pdf}{0.98\textwidth}{5.0cm}
+\caption{Visual summary of Section~S9 and S11 controls. (a)~Class-specificity and learning controls for Saliency: MI vs.\ wrong-class STTC/HYP logits on the 4 tested multi-label models, separate single-label HYP-only FCN/TCN models (Table~S19), and shuffled-MI FCN. (b)~5-initialization MI-only parameter randomization across 56 tested deep-model pairs (open: 5-init random mean $\pm$ s.d.; filled: trained; annotated with mean rank correlation $\rho_\mathrm{rand}$).}
+\end{figure}
 \begin{table}[h]
 \centering
 \footnotesize
@@ -274,6 +284,11 @@ global\_rhythm & 0.7\% & 4 \\
 \end{table}
 
 \section*{S10. Attribution implementation audits (convergence, SmoothGrad $\sigma$, IG deltas)}
+\begin{figure}[h]
+\centering
+\genfig{supp_fig_audits.pdf}{0.98\textwidth}{5.0cm}
+\caption{Visual summary of implementation audits (Tables~S16 and S20). (a)~SmoothGrad noise-level ($\sigma$) sensitivity across FCN, TCN, and SA-Transformer-AE (seed 0; shaded bands: 95\% bootstrap CIs). (b)~Matched 9-deep-model KernelSHAP convergence from 300 coalitions (mean 0.61) to 2,000 coalitions (mean 0.70, with 95\% bootstrap CIs) on all 300 MI test ECGs (seed 0).}
+\end{figure}
 \begin{table}[h]
 \centering
 \footnotesize
