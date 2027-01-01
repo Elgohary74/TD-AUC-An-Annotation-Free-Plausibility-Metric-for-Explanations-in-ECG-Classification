@@ -1,6 +1,6 @@
 # TD-AUC: Plausibility Metric and Faithfulness Analysis for Explanations in ECG Classification
 
-Official code and [Supplementary Material (Tables S1–S18)](docs/supplement.pdf) for **“TD-AUC: An Annotation-Free Plausibility Metric and Faithfulness Analysis for Explanations in ECG Classification”**, including the modular benchmark pipeline and the peer-review revision & sensitivity analysis suite.
+Official code and [Supplementary Material (Tables S1–S20)](docs/supplement.pdf) for **“TD-AUC: An Annotation-Free Plausibility Metric and Faithfulness Analysis for Explanations in ECG Classification”**, including the modular benchmark pipeline and the peer-review revision & sensitivity analysis suite.
 
 ## Repository Structure
 
