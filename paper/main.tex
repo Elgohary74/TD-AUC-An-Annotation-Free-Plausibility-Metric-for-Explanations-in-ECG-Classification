@@ -132,7 +132,7 @@ Faithfulness is evaluated on all 408 cohort ECGs and separately on the 300 MI EC
 \begin{figure*}[!t]
 \centering
 \genfig{fig_heatmap.pdf}{\textwidth}{6.0cm}
-\caption{TD-AUC for MI (inferior vs.\ anterior) and CD (RBBB vs.\ LBBB), and lead-deletion gain (LDG) for every model--method pair. 0.5 = chance; red = concordant; grey = not applicable. Rows sorted by macro-AUC; *: input-energy control.}
+\caption{TD-AUC for MI (inferior vs.\ anterior) and CD (RBBB vs.\ LBBB), and lead-deletion gain (LDG) for every model--method pair. 0.5 = chance; red = concordant, blue = anti-concordant; hatched = not applicable. Rows sorted by macro-AUC; *: input-energy control.}
 \label{fig:heatmap}
 \end{figure*}
 
@@ -163,7 +163,7 @@ Energy (C) & -- & .50 & .12 & .013 & .013 & .014 & .021 & -- \\
 \end{tabular}
 
 \vspace{2pt}
-{\scriptsize Mean over $n_m$ models ($\pm$ across-model s.d.; AUC SE $\approx.03$ MI, $.05$ CD; per-pair 95\% CIs: Table~S3; 9-model table: Table~S18) and 3 seeds. Pooled 408-ECG LDG/SDG ($n_\mathrm{rand}=3$), LDG$_\mathrm{m}$/LDG$^*$ ($n_\mathrm{rand}=20$); full 2$\times$2 MI ablation (incl.\ LDG$_\mathrm{s+N}$): Table~S8. $^\dagger$3 fallbacks (native 6-CNN: .65). $^\ddagger$3 models, 40 MI ECGs, 3 inits.\par}
+{\scriptsize Mean over $n_m$ models ($\pm$ across-model s.d.; AUC SE $\approx.03$ MI, $.05$ CD; per-pair 95\% CIs: Table~S3; 9-model table: Table~S18) and 3 seeds. Pooled 408-ECG LDG/SDG ($n_\mathrm{rand}=3$), LDG$_\mathrm{m}$ (= LDG$_\mathrm{mag}$)/LDG$^*$ ($n_\mathrm{rand}=20$); full 2$\times$2 MI ablation (incl.\ LDG$_\mathrm{s+N}$): Table~S8. $^\dagger$3 fallbacks (native 6-CNN: .65). $^\ddagger$3 models, 40 MI ECGs, 3 inits.\par}
 \end{table}
 
 \begin{figure}[!t]
