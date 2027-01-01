@@ -1,0 +1,21 @@
+\begin{table}[h]
+\centering
+\small
+\caption{Test macro-AUC for every training seed.}
+\begin{tabular}{lcccc}
+\toprule
+Model & seed 0 & seed 1 & seed 2 & mean$\pm$s.d. \\
+\midrule
+TCN & .926 & .928 & .927 & .927$\pm$.001 \\
+InceptionTime & .925 & .928 & .927 & .927$\pm$.001 \\
+xECGArch-style & .925 & .926 & .925 & .925$\pm$.000 \\
+CNN-BiLSTM & .925 & .922 & .923 & .924$\pm$.002 \\
+XResNet1d-50 & .921 & .920 & .917 & .919$\pm$.002 \\
+FCN & .916 & .918 & .919 & .918$\pm$.002 \\
+XGBoost-feat. & .915 & .915 & .913 & .914$\pm$.001 \\
+STFT-2D-CNN & .910 & .911 & .907 & .909$\pm$.002 \\
+SA-Transformer-AE & .898 & .904 & .903 & .902$\pm$.004 \\
+ProtoECG-1D & .881 & .896 & .898 & .892$\pm$.010 \\
+\bottomrule
+\end{tabular}
+\end{table}

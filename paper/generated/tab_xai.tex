@@ -1,0 +1,26 @@
+\begin{table}[!t]
+\centering
+\caption{Explanation quality averaged over the $n_m$ models each method applies to and over \NXAISeeds{} training seeds. TD-AUC: territory discrimination of the lead contribution profile (0.5 = no lead localisation). LDG: lead-deletion gain over random order (signed ranking, zero-filling); LDG$^*$: magnitude ranking, removed leads replaced by those of a random normal test ECG (higher = more faithful). $\rho_\mathrm{rand}$: rank correlation between lead profiles of trained and randomised weights (lower = passes the sanity check). Family: G gradient, P perturbation, T tree, I intrinsic, C control.}
+\label{tab:xai}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lccccccc}
+\toprule
+Method & Fam. & $n_m$ & TD-AUC$_\mathrm{MI}$ & TD-AUC$_\mathrm{CD}$ & LDG & LDG$^*$ & $\rho_\mathrm{rand}$ \\
+\midrule
+Saliency & G & 9 & .91{\tiny$\pm$.12} & .66{\tiny$\pm$.13} & .053 & .062 & .11 \\
+Grad×Input & G & 9 & .74{\tiny$\pm$.13} & .25{\tiny$\pm$.14} & .142 & .061 & .64 \\
+Integrated Gradients & G & 9 & .73{\tiny$\pm$.11} & .21{\tiny$\pm$.07} & .213 & .067 & .66 \\
+SmoothGrad & G & 9 & .87{\tiny$\pm$.13} & .58{\tiny$\pm$.13} & .037 & .064 & \textbf{.00} \\
+DeepLIFT & G & 9 & .68{\tiny$\pm$.17} & .26{\tiny$\pm$.16} & .169 & .066 & .62 \\
+Occlusion & P & 10 & .67{\tiny$\pm$.10} & .39{\tiny$\pm$.09} & .187 & .050 & .21 \\
+KernelSHAP & P & 10 & .59{\tiny$\pm$.10} & .53{\tiny$\pm$.09} & .178 & .039 & -- \\
+LIME & P & 10 & .70{\tiny$\pm$.14} & .55{\tiny$\pm$.15} & \textbf{.261} & .062 & -- \\
+TreeSHAP & T & 1 & \textbf{.93} & \textbf{1.00} & .085 & \textbf{.091} & -- \\
+Attention rollout & I & 1 & .77 & .32 & .017 & .088 & .07 \\
+Prototype-IG & I & 1 & .61 & .14 & .175 & .060 & .54 \\
+\midrule
+Input energy (control) & C & 10 & .50{\tiny$\pm$.00} & .12{\tiny$\pm$.00} & .013 & .013 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

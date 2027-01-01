@@ -8,6 +8,7 @@
 ² *Computer Engineering Department, Faculty of Engineering, Cairo University, Cairo, Egypt*
 
 [![IEEE Xplore](https://img.shields.io/badge/Published-IEEE%20Xplore-00629B?logo=ieee&logoColor=white)](#citation)
+[![LaTeX](https://img.shields.io/badge/Paper-LaTeX%20Source-008080?logo=latex&logoColor=white)](paper/main.tex)
 [![Supplement](https://img.shields.io/badge/Supplement-Tables%20S1--S20%20(PDF)-B31B1B?logo=adobeacrobatreader&logoColor=white)](docs/supplement.pdf)
 [![Dataset](https://img.shields.io/badge/Dataset-PTB--XL%20v1.0.3-2E7D32)](https://physionet.org/content/ptb-xl/1.0.3/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
@@ -33,10 +34,10 @@ This repository provides the official code, modular Python benchmark, self-conta
 
 ## Key Findings
 
-* **Most models recover anatomical territories without localization supervision:** Across **10 classifier architectures × 3 training seeds × up to 11 attribution methods**, **88.5% (69/78)** of model–method pairs exceed a 1,000-draw label-permutation null (BH-FDR $q < 0.05$) and **92.9%** exceed their own 5-initialization randomized-weight baseline (`0.752` trained vs. `0.507` random), while the input-energy control stays at `0.50`.
+* **Most models recover anatomical territories without localization supervision:** Across **10 classifier architectures × 3 training seeds × up to 11 attribution methods**, **88.5% (69/78)** of model–method pairs exceed a 1,000-draw label-permutation null (BH-FDR $q < 0.05$) and **92.9% (52/56 tested deep-model pairs)** exceed their own 5-initialization randomized-weight baseline (`0.752` trained vs. `0.507` random), while the input-energy control stays at `0.50`.
 * **Plain gradient Saliency leads generic deep methods and passes every sanity & control check:** Plain **Saliency** (`TD-AUC = 0.91`, paired Wilcoxon vs. SmoothGrad `0.87`: $p = 0.039$) passes 5-init parameter randomization ($\rho_{\mathrm{rand}} = 0.12$) and drops to chance on separate single-label `HYP`-only models (`0.50–0.58`) and shuffled-MI controls (`0.57`). Conversely, **gradient×input methods** (`Grad×Input`, `IG`, `DeepLIFT`) remain largely input-dominated ($\rho_{\mathrm{rand}} = 0.60\text{–}0.64$).
-* **Accuracy–plausibility alignment is method-dependent, not guaranteed:** Across architectures, macro-AUC is uncorrelated with perturbation TD-AUC ($\rho = -0.01$, 95% CI $[-0.79, 0.76]$; $\rho = 0.05$ with converged KernelSHAP at 2,000 coalitions), whereas pure gradients show a positive trend ($\rho = +0.62$, $[-0.16, 0.95]$; SmoothGrad $\rho = +0.73$, $p = 0.025$).
-* **Deletion faithfulness depends strongly on the removal operator—validated by 2×2 ablation & ROAR:** Standard signed zero-filling (`LDG`) favors zero-masking perturbations and correlates *negatively* with TD-AUC (within-model $\rho = -0.36$, MixedLM $p < 0.001$). Switching to magnitude-ranked normal-ECG replacement (`LDG*`) reverses this relation (within-model $\rho = +0.47$, generic-only pooled $\rho = +0.64$, MixedLM $p < 0.001$). Under distribution-shift-free **lead-level Remove-and-Retrain (ROAR)** on FCN, **Saliency** causes the largest retrained MI AUC drop (`-0.038` at $k=4$, `-0.041` at $k=6$), ahead of `IG` (`-0.008 / -0.036`), `LIME` (`-0.009 / -0.007`), and `Random` (`-0.0002 / -0.0016`).
+* **No consistent accuracy–plausibility relationship could be established:** Across architectures ($n = 9\text{–}10$), macro-AUC is uncorrelated with perturbation TD-AUC ($\rho = -0.01$, 95% CI $[-0.79, 0.76]$; matched 9-model seed-0 sensitivity $\rho = 0.05$ with converged KernelSHAP at 2,000 coalitions), whereas pure gradients show a positive trend ($\rho = +0.62$, $[-0.16, 0.95]$; SmoothGrad $\rho = +0.73$, $p = 0.025$).
+* **Deletion faithfulness depends on both the ranking rule and replacement operator—validated by 2×2 ablation & FCN ROAR:** Standard signed zero-filling (`LDG`) favors zero-masking perturbations and correlates *negatively* with TD-AUC (within-model $\rho = -0.36$, MixedLM $p < 0.001$). Switching to magnitude-ranked normal-ECG replacement (`LDG*`) aligns faithfulness with territory concordance (within-model $\rho = +0.47$, generic-only pooled $\rho = +0.64$, MixedLM $p < 0.001$). Under distribution-shift-free **FCN lead-level Remove-and-Retrain (ROAR)**, **Saliency** causes the largest retrained MI AUC drop (`-0.038` at $k=4$, `-0.041` at $k=6$), ahead of `IG` (`-0.008 / -0.036`), `LIME` (`-0.009 / -0.007`), and `Random` (`-0.0002 / -0.0016`).
 
 ---
 
@@ -93,6 +94,11 @@ This repository provides the official code, modular Python benchmark, self-conta
 ├── docs/
 │   ├── supplement.pdf                       # Full Supplementary Material (Tables S1–S20)
 │   └── figures/                             # High-DPI paper figures rendered in this README
+├── paper/
+│   ├── main.tex                             # Camera-ready 6-page IEEEtran LaTeX manuscript
+│   ├── supplement.tex                       # Supplementary Material LaTeX source (Tables S1–S20)
+│   ├── refs.bib                             # BibTeX references
+│   └── generated/                           # Vector PDF figures and auto-generated LaTeX macros/tables
 ├── src/
 │   ├── data.py                              # PTB-XL 100 Hz prep, full & pure MI cohorts, covariate metadata
 │   ├── metrics.py                           # Macro-AUC, F1 tuning, single & paired multi-seed bootstrap CIs

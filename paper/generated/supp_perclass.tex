@@ -1,0 +1,23 @@
+\begin{table}[h]
+\centering
+\small
+\caption{Per-class test AUC and F1 (fold 10), mean over \NSeeds{} seed(s); F1 uses per-class thresholds tuned on fold 9.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccc}
+\toprule
+Model & AUC NORM & AUC MI & AUC STTC & AUC CD & AUC HYP & F1 NORM & F1 MI & F1 STTC & F1 CD & F1 HYP \\
+\midrule
+TCN & .947 & .928 & .933 & .923 & .904 & .859 & .748 & .766 & .757 & .602 \\
+InceptionTime & .947 & .923 & .934 & .921 & .907 & .860 & .746 & .761 & .754 & .603 \\
+xECGArch-style & .945 & .925 & .936 & .920 & .901 & .861 & .743 & .767 & .749 & .603 \\
+CNN-BiLSTM & .946 & .922 & .932 & .914 & .903 & .863 & .739 & .765 & .750 & .607 \\
+XResNet1d-50 & .942 & .918 & .931 & .907 & .898 & .853 & .732 & .754 & .731 & .598 \\
+FCN & .940 & .924 & .930 & .903 & .890 & .852 & .733 & .759 & .729 & .595 \\
+XGBoost-feat. & .934 & .903 & .930 & .902 & .902 & .845 & .700 & .744 & .723 & .618 \\
+STFT-2D-CNN & .934 & .881 & .931 & .896 & .903 & .845 & .668 & .748 & .697 & .617 \\
+SA-Transformer-AE & .929 & .886 & .924 & .884 & .887 & .847 & .686 & .740 & .671 & .576 \\
+ProtoECG-1D & .926 & .890 & .895 & .890 & .856 & .835 & .697 & .713 & .696 & .561 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

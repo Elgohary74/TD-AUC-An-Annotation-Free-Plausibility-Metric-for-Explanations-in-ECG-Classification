@@ -1,0 +1,24 @@
+
+\begin{table*}[!t]
+\centering
+\caption{Classification on the PTB-XL test fold (fold 10, $n=\NTest$). Macro-AUC: mean over \NSeeds{} seeds ($\pm$ s.d.); 95\% CI: 1000-sample bootstrap of the seed-0 test predictions. F1 uses per-class thresholds tuned on fold 9. Best value per column in bold.}
+\label{tab:perf}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrccccccccc}
+\toprule
+Model & Params & Macro-AUC & 95\% CI & Macro-F1 & AUPRC & NORM & MI & STTC & CD & HYP \\
+\midrule
+TCN & 381k & \textbf{.927}$\pm$.001 & [.919, .933] & \textbf{.746} & \textbf{.823} & \textbf{.947} & \textbf{.928} & .933 & \textbf{.923} & .904 \\
+InceptionTime & 474k & \textbf{.927}$\pm$.001 & [.919, .932] & .745 & .818 & \textbf{.947} & .923 & .934 & .921 & \textbf{.907} \\
+xECGArch-style & 497k & .925$\pm$.000 & [.918, .932] & .745 & .821 & .945 & .925 & \textbf{.936} & .920 & .901 \\
+CNN-BiLSTM & 176k & .924$\pm$.002 & [.919, .932] & .745 & .816 & .946 & .922 & .932 & .914 & .903 \\
+XResNet1d-50 & 4.7M & .919$\pm$.002 & [.914, .928] & .734 & .808 & .942 & .918 & .931 & .907 & .898 \\
+FCN & 276k & .918$\pm$.002 & [.908, .923] & .734 & .804 & .940 & .924 & .930 & .903 & .890 \\
+XGBoost-feat. & 1402 trees & .914$\pm$.001 & [.908, .923] & .726 & .798 & .934 & .903 & .930 & .902 & .902 \\
+STFT-2D-CNN & 97k & .909$\pm$.002 & [.903, .917] & .715 & .782 & .934 & .881 & .931 & .896 & .903 \\
+SA-Transformer-AE & 807k & .902$\pm$.004 & [.890, .906] & .704 & .774 & .929 & .886 & .924 & .884 & .887 \\
+ProtoECG-1D & 168k & .892$\pm$.010 & [.872, .889] & .701 & .747 & .926 & .890 & .895 & .890 & .856 \\
+\bottomrule
+\end{tabular}
+\end{table*}

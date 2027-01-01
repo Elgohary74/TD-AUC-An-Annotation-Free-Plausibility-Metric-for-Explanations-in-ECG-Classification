@@ -1,0 +1,432 @@
+ ---------------------------------------------------------------------------------------------
+% Reference audit, 18 Nov 2026. Every entry was checked by web search against publisher, PubMed,
+% arXiv, DBLP or proceedings records (title, authors, venue, volume, pages, DOI as shown there).
+% Full texts were not read. Notes mark details that could not be confirmed; in those cases the
+% uncertain detail is left out rather than guessed. Check the notes before submission.
+% Revision, 19 Nov 2026:
+%  - added wagner2022ptbxlv103 (cited in main.tex for the v1.0.3 record counts);
+%  - IEEE style: more than six authors -> first author et al. ("and others"); the full author
+%    lists are kept in comments above those entries (wagner2020ptbxl, sethi2025protoecgnet,
+%    hannun2019cardiologist, bender2024analysis, maurer2026xgnn4mi, ismailfawaz2020inceptiontime,
+%    kokhlikyan2020captum);
+%  - shah2025electrocardiogram and madan2022hybrid: full author lists confirmed (Nature / MDPI pages);
+%  - chen2019looks: pages removed (DBLP 8928-8939 vs ACM 8930-8941), as for the other NeurIPS entries.
+% Revision, 21 Nov 2026:
+%  - the Introduction now cites wagner2022ptbxlv103 next to wagner2020ptbxl for the v1.0.3 counts
+%    (21,799 records, 18,869 patients), as the Methods section already did;
+%  - added goldberger2000physionet (standard PhysioNet citation). NOT verified online: entered from
+%    memory while web search was unavailable. Check it against the "please cite" box on the PTB-XL
+%    v1.0.3 PhysioNet page before citing it. Uncited entries are not printed by BibTeX.
+% ---------------------------------------------------------------------------------------------
+
+% Checked: Nature (Sci Data). The 2020 paper reports 21,837 records; the counts used in main.tex
+% (21,799 records, 18,869 patients) are those of PhysioNet v1.0.3 -> wagner2022ptbxlv103, which is
+% cited next to this entry wherever the counts appear (Introduction and Methods).
+% Full author list: Wagner, Patrick; Strodthoff, Nils; Bousseljot, Ralf-Dieter; Kreiseler, Dieter;
+% Lunze, Fatima I.; Samek, Wojciech; Schaeffter, Tobias.
+@article{wagner2020ptbxl,
+  author  = {Wagner, Patrick and others},
+  title   = {{PTB-XL}, a large publicly available electrocardiography dataset},
+  journal = {Scientific Data},
+  volume  = {7},
+  number  = {1},
+  pages   = {154},
+  year    = {2020},
+  doi     = {10.1038/s41597-020-0495-6}
+}
+
+% Checked: PhysioNet dataset page (version 1.0.3, published 9 Nov 2022, DOI 10.13026/kfzx-aw45).
+% IEEEtran.bst does not print the doi field, so the DOI is given in note.
+% Cited with wagner2020ptbxl in the Introduction and in Methods (Dataset) for the v1.0.3 counts.
+@misc{wagner2022ptbxlv103,
+  author       = {Wagner, Patrick and Strodthoff, Nils and Bousseljot, Ralf-Dieter and Samek, Wojciech and Schaeffter, Tobias},
+  title        = {{PTB-XL}, a large publicly available electrocardiography dataset (version 1.0.3)},
+  howpublished = {PhysioNet},
+  year         = {2022},
+  note         = {doi: 10.13026/kfzx-aw45}
+}
+
+% NOT verified online (entered from memory on 21 Nov 2026; web search unavailable). Standard PhysioNet
+% citation; verify authors, volume, issue and pages on the PTB-XL PhysioNet page before citing.
+% Full author list (from memory): Goldberger, A. L.; Amaral, L. A. N.; Glass, L.; Hausdorff, J. M.;
+% Ivanov, P. Ch.; Mark, R. G.; Mietus, J. E.; Moody, G. B.; Peng, C.-K.; Stanley, H. E.
+% Only printed if cited, e.g. \cite{wagner2020ptbxl,wagner2022ptbxlv103,goldberger2000physionet}.
+@article{goldberger2000physionet,
+  author  = {Goldberger, Ary L. and others},
+  title   = {{PhysioBank}, {PhysioToolkit}, and {PhysioNet}: Components of a new research resource for complex physiologic signals},
+  journal = {Circulation},
+  volume  = {101},
+  number  = {23},
+  pages   = {e215--e220},
+  year    = {2000},
+  doi     = {10.1161/01.CIR.101.23.e215}
+}
+
+% Checked: arXiv 2004.13701 / ADS / IEEE Xplore 9190034.
+@article{strodthoff2021deep,
+  author  = {Strodthoff, Nils and Wagner, Patrick and Schaeffter, Tobias and Samek, Wojciech},
+  title   = {Deep Learning for {ECG} Analysis: Benchmarks and Insights from {PTB-XL}},
+  journal = {IEEE Journal of Biomedical and Health Informatics},
+  volume  = {25},
+  number  = {5},
+  pages   = {1519--1528},
+  year    = {2021},
+  doi     = {10.1109/JBHI.2020.3022989}
+}
+
+% Checked: PubMed 30523982 / arXiv 1806.07385.
+@article{strodthoff2019detecting,
+  author  = {Strodthoff, Nils and Strodthoff, Claas},
+  title   = {Detecting and interpreting myocardial infarction using fully convolutional neural networks},
+  journal = {Physiological Measurement},
+  volume  = {40},
+  number  = {1},
+  pages   = {015001},
+  year    = {2019},
+  doi     = {10.1088/1361-6579/aaf34d}
+}
+
+% Checked: Nature (Sci Rep) / PMC11161651. Given names not shown in the records, so initials are used.
+@article{goettling2024xecgarch,
+  author  = {Goettling, M. and Hammer, A. and Malberg, H. and Schmidt, M.},
+  title   = {{xECGArch}: a trustworthy deep learning architecture for interpretable {ECG} analysis considering short-term and long-term features},
+  journal = {Scientific Reports},
+  volume  = {14},
+  pages   = {13122},
+  year    = {2024},
+  doi     = {10.1038/s41598-024-63656-x}
+}
+
+% Checked: PMLR v298 (sethi25a). Venue corrected from the earlier draft (MLHC 2025, PMLR 298).
+% Full author list: Sethi, Sahil; Chen, David; Statchen, Thomas; Burkhart, Michael C.; Bhandari, Nipun;
+% Ramadan, Bashar; Beaulieu-Jones, Brett.
+@inproceedings{sethi2025protoecgnet,
+  author    = {Sethi, Sahil and others},
+  title     = {{ProtoECGNet}: Case-Based Interpretable Deep Learning for Multi-Label {ECG} Classification with Contrastive Learning},
+  booktitle = {Proceedings of the 10th Machine Learning for Healthcare Conference},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {298},
+  year      = {2025}
+}
+
+% Checked: Cell (iScience) / ResearchGate.
+@article{zhang2021interpretable,
+  author  = {Zhang, Dongdong and Yang, Samuel and Yuan, Xiaohui and Zhang, Ping},
+  title   = {Interpretable deep learning for automatic diagnosis of 12-lead electrocardiogram},
+  journal = {iScience},
+  volume  = {24},
+  number  = {4},
+  pages   = {102373},
+  year    = {2021},
+  doi     = {10.1016/j.isci.2021.102373}
+}
+
+% Checked: MDPI DOI / PMC9025942. Full given names confirmed on the MDPI article page.
+@article{madan2022hybrid,
+  author  = {Madan, Parul and Singh, Vijay and Singh, Devesh Pratap and Diwakar, Manoj and Pant, Bhaskar and Kishor, Avadh},
+  title   = {A hybrid deep learning approach for {ECG}-based arrhythmia classification},
+  journal = {Bioengineering},
+  volume  = {9},
+  number  = {4},
+  pages   = {152},
+  year    = {2022},
+  doi     = {10.3390/bioengineering9040152}
+}
+
+% Checked: IEEE Xplore 8759878 / Semantic Scholar.
+@article{huang2019ecg,
+  author  = {Huang, Jingshan and Chen, Binqiang and Yao, Bin and He, Wangpeng},
+  title   = {{ECG} Arrhythmia Classification Using {STFT}-Based Spectrogram and Convolutional Neural Network},
+  journal = {IEEE Access},
+  volume  = {7},
+  pages   = {92871--92880},
+  year    = {2019},
+  doi     = {10.1109/ACCESS.2019.2928017}
+}
+
+% Checked: Nature (Sci Rep) / PMC11914083 / ResearchGate. Author list and order confirmed:
+% Shah, Singh, Mohamed, Bharany, Rehman, Hussen (the citation record on the article page).
+@article{shah2025electrocardiogram,
+  author  = {Shah, Ameet and Singh, Dhanpratap and Mohamed, Heba G. and Bharany, Salil and Rehman, Ateeq Ur and Hussen, Seada},
+  title   = {Electrocardiogram analysis for cardiac arrhythmia classification and prediction through self attention based auto encoder},
+  journal = {Scientific Reports},
+  volume  = {15},
+  pages   = {9230},
+  year    = {2025},
+  doi     = {10.1038/s41598-025-93906-5}
+}
+
+% Checked: Nature Medicine / PubMed 30617320.
+% Full author list: Hannun, Awni Y.; Rajpurkar, Pranav; Haghpanahi, Masoumeh; Tison, Geoffrey H.;
+% Bourn, Codie; Turakhia, Mintu P.; Ng, Andrew Y.
+@article{hannun2019cardiologist,
+  author  = {Hannun, Awni Y. and others},
+  title   = {Cardiologist-level arrhythmia detection and classification in ambulatory electrocardiograms using a deep neural network},
+  journal = {Nature Medicine},
+  volume  = {25},
+  number  = {1},
+  pages   = {65--69},
+  year    = {2019},
+  doi     = {10.1038/s41591-018-0268-3}
+}
+
+% Checked: Nature Communications / PubMed 32273514 (12 authors, shortened here).
+@article{ribeiro2020automatic,
+  author  = {Ribeiro, A. H. and others},
+  title   = {Automatic diagnosis of the 12-lead {ECG} using a deep neural network},
+  journal = {Nature Communications},
+  volume  = {11},
+  number  = {1},
+  pages   = {1760},
+  year    = {2020},
+  doi     = {10.1038/s41467-020-15432-4}
+}
+
+% Checked: arXiv 2305.17043 / Fraunhofer; journal version CBM 176:108525.
+@article{wagner2024explaining,
+  author  = {Wagner, Patrick and Mehari, Temesgen and Haverkamp, Wilhelm and Strodthoff, Nils},
+  title   = {Explaining deep learning for {ECG} analysis: Building blocks for auditing and knowledge discovery},
+  journal = {Computers in Biology and Medicine},
+  volume  = {176},
+  pages   = {108525},
+  year    = {2024},
+  doi     = {10.1016/j.compbiomed.2024.108525}
+}
+
+% Checked: PubMed 37126621 / IEEE Xplore (28(4):1848-1859) / Goettingen Research Online. Early access 2023, issue 2024.
+% Full author list: Bender, Theresa; Beinecke, Jacqueline M.; Krefting, Dagmar; M{\"u}ller, Carolin;
+% Dathe, Henning; Seidler, Tim; Spicher, Nicolai; Hauschild, Anne-Christin.
+@article{bender2024analysis,
+  author  = {Bender, Theresa and others},
+  title   = {Analysis of a Deep Learning Model for 12-Lead {ECG} Classification Reveals Learned Features Similar to Diagnostic Criteria},
+  journal = {IEEE Journal of Biomedical and Health Informatics},
+  volume  = {28},
+  number  = {4},
+  pages   = {1848--1859},
+  year    = {2024},
+  doi     = {10.1109/JBHI.2023.3271858}
+}
+
+% Checked: Nature (npj Digit Med) / PubMed 41652051 (9(1):256) / FAU CRIS.
+% Full author list: Maurer, M. C.; Hempel, P.; Steinhaus, K. E.; Chereda, H.; Vollmer, M.; Krefting, D.;
+% Spicher, N.; Hauschild, A.-C.
+@article{maurer2026xgnn4mi,
+  author  = {Maurer, M. C. and others},
+  title   = {{xGNN4MI}: explainability of graph neural networks in 12-lead electrocardiography for cardiovascular disease classification},
+  journal = {npj Digital Medicine},
+  volume  = {9},
+  number  = {1},
+  pages   = {256},
+  year    = {2026},
+  doi     = {10.1038/s41746-026-02367-1}
+}
+
+% Checked: arXiv listing / AAI Lab page / Google Scholar (19 Nov 2026). Preprint; no journal version.
+@misc{gumpfer2026beyond,
+  author       = {Gumpfer, Nils and Guckert, Michael and Sossalla, Samuel and A{\ss}mus, Birgit and Hannig, Jennifer},
+  title        = {Beyond Local Inspection: Global, Guideline-Grounded Evaluation of Post-hoc {XAI} Methods for {ECG} Classification},
+  howpublished = {arXiv:2607.24035},
+  year         = {2026}
+}
+
+% Checked: IEEE Xplore 7966039 / DBLP.
+@inproceedings{wang2017time,
+  author    = {Wang, Zhiguang and Yan, Weizhong and Oates, Tim},
+  title     = {Time series classification from scratch with deep neural networks: A strong baseline},
+  booktitle = {Proc. International Joint Conference on Neural Networks (IJCNN)},
+  pages     = {1578--1585},
+  year      = {2017},
+  doi       = {10.1109/IJCNN.2017.7966039}
+}
+
+% Checked: Springer / Monash.
+% Full author list: Ismail Fawaz, Hassan; Lucas, Benjamin; Forestier, Germain; Pelletier, Charlotte;
+% Schmidt, Daniel F.; Weber, Jonathan; Webb, Geoffrey I.; Idoumghar, Lhassane; Muller, Pierre-Alain;
+% Petitjean, Fran{\c{c}}ois.
+@article{ismailfawaz2020inceptiontime,
+  author  = {{Ismail Fawaz}, Hassan and others},
+  title   = {{InceptionTime}: Finding {AlexNet} for time series classification},
+  journal = {Data Mining and Knowledge Discovery},
+  volume  = {34},
+  number  = {6},
+  pages   = {1936--1962},
+  year    = {2020},
+  doi     = {10.1007/s10618-020-00710-y}
+}
+
+% Checked: arXiv 1803.01271 (no conference or journal version found).
+@misc{bai2018empirical,
+  author       = {Bai, Shaojie and Kolter, J. Zico and Koltun, Vladlen},
+  title        = {An empirical evaluation of generic convolutional and recurrent networks for sequence modeling},
+  howpublished = {arXiv:1803.01271},
+  year         = {2018}
+}
+
+% Checked: DBLP / CVF open access.
+@inproceedings{he2019bag,
+  author    = {He, Tong and Zhang, Zhi and Zhang, Hang and Zhang, Zhongyue and Xie, Junyuan and Li, Mu},
+  title     = {Bag of tricks for image classification with convolutional neural networks},
+  booktitle = {Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages     = {558--567},
+  year      = {2019},
+  doi       = {10.1109/CVPR.2019.00065}
+}
+
+% Checked: ACM Digital Library.
+@inproceedings{chen2016xgboost,
+  author    = {Chen, Tianqi and Guestrin, Carlos},
+  title     = {{XGBoost}: A scalable tree boosting system},
+  booktitle = {Proc. ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+  pages     = {785--794},
+  year      = {2016},
+  doi       = {10.1145/2939672.2939785}
+}
+
+% Checked: NeurIPS proceedings page (author order as listed there). Pages omitted: DBLP gives
+% 8928-8939, ACM / Curran 8930-8941 (same rule as for the other NeurIPS entries).
+@inproceedings{chen2019looks,
+  author    = {Chen, Chaofan and Li, Oscar and Tao, Daniel and Barnett, Alina and Rudin, Cynthia and Su, Jonathan K.},
+  title     = {This looks like that: Deep learning for interpretable image recognition},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {32},
+  year      = {2019}
+}
+
+% Checked: DBLP / Oxford ORA (ICLR 2014 Workshop Track; arXiv 1312.6034).
+@inproceedings{simonyan2014deep,
+  author    = {Simonyan, Karen and Vedaldi, Andrea and Zisserman, Andrew},
+  title     = {Deep inside convolutional networks: Visualising image classification models and saliency maps},
+  booktitle = {ICLR Workshop Track},
+  year      = {2014}
+}
+
+% Checked: PMLR v70.
+@inproceedings{shrikumar2017learning,
+  author    = {Shrikumar, Avanti and Greenside, Peyton and Kundaje, Anshul},
+  title     = {Learning important features through propagating activation differences},
+  booktitle = {Proc. International Conference on Machine Learning (ICML)},
+  series    = {PMLR},
+  volume    = {70},
+  pages     = {3145--3153},
+  year      = {2017}
+}
+
+% Checked: PMLR v70.
+@inproceedings{sundararajan2017axiomatic,
+  author    = {Sundararajan, Mukund and Taly, Ankur and Yan, Qiqi},
+  title     = {Axiomatic attribution for deep networks},
+  booktitle = {Proc. International Conference on Machine Learning (ICML)},
+  series    = {PMLR},
+  volume    = {70},
+  pages     = {3319--3328},
+  year      = {2017}
+}
+
+% Checked: arXiv 1706.03825.
+@misc{smilkov2017smoothgrad,
+  author       = {Smilkov, Daniel and Thorat, Nikhil and Kim, Been and Vi{\'e}gas, Fernanda and Wattenberg, Martin},
+  title        = {{SmoothGrad}: removing noise by adding noise},
+  howpublished = {arXiv:1706.03825},
+  year         = {2017}
+}
+
+% Checked: Springer / DBLP (LNCS 8689).
+@inproceedings{zeiler2014visualizing,
+  author    = {Zeiler, Matthew D. and Fergus, Rob},
+  title     = {Visualizing and understanding convolutional networks},
+  booktitle = {Proc. European Conference on Computer Vision (ECCV)},
+  series    = {LNCS},
+  volume    = {8689},
+  pages     = {818--833},
+  year      = {2014},
+  doi       = {10.1007/978-3-319-10590-1_53}
+}
+
+% Checked: ACM Digital Library.
+@inproceedings{ribeiro2016why,
+  author    = {Ribeiro, Marco Tulio and Singh, Sameer and Guestrin, Carlos},
+  title     = {`{Why} should {I} trust you?': Explaining the predictions of any classifier},
+  booktitle = {Proc. ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+  pages     = {1135--1144},
+  year      = {2016},
+  doi       = {10.1145/2939672.2939778}
+}
+
+% Checked: NeurIPS 2017 listings. Pages omitted: printings differ (4765-4774 vs 4768-4777).
+@inproceedings{lundberg2017unified,
+  author    = {Lundberg, Scott M. and Lee, Su-In},
+  title     = {A unified approach to interpreting model predictions},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {30},
+  year      = {2017}
+}
+
+% Checked: Nature Machine Intelligence (10 authors, shortened here).
+@article{lundberg2020local,
+  author  = {Lundberg, Scott M. and others},
+  title   = {From local explanations to global understanding with explainable {AI} for trees},
+  journal = {Nature Machine Intelligence},
+  volume  = {2},
+  number  = {1},
+  pages   = {56--67},
+  year    = {2020},
+  doi     = {10.1038/s42256-019-0138-9}
+}
+
+% Checked: ACL Anthology 2020.acl-main.385.
+@inproceedings{abnar2020quantifying,
+  author    = {Abnar, Samira and Zuidema, Willem},
+  title     = {Quantifying attention flow in transformers},
+  booktitle = {Proc. Annual Meeting of the Association for Computational Linguistics (ACL)},
+  pages     = {4190--4197},
+  year      = {2020},
+  doi       = {10.18653/v1/2020.acl-main.385}
+}
+
+% Checked: NeurIPS 2018 listings. Pages omitted: printings differ (9505-9515 vs 9525-9536).
+@inproceedings{adebayo2018sanity,
+  author    = {Adebayo, Julius and Gilmer, Justin and Muelly, Michael and Goodfellow, Ian and Hardt, Moritz and Kim, Been},
+  title     = {Sanity checks for saliency maps},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {31},
+  year      = {2018}
+}
+
+% Checked: IEEE Xplore 7552539 / MathSciNet.
+@article{samek2017evaluating,
+  author  = {Samek, Wojciech and Binder, Alexander and Montavon, Gr{\'e}goire and Lapuschkin, Sebastian and M{\"u}ller, Klaus-Robert},
+  title   = {Evaluating the visualization of what a deep neural network has learned},
+  journal = {IEEE Transactions on Neural Networks and Learning Systems},
+  volume  = {28},
+  number  = {11},
+  pages   = {2660--2673},
+  year    = {2017},
+  doi     = {10.1109/TNNLS.2016.2599820}
+}
+
+% Checked: NeurIPS 2019 proceedings / arXiv 1806.10758. Pages omitted: DBLP and Google Scholar differ.
+@inproceedings{hooker2019benchmark,
+  author    = {Hooker, Sara and Erhan, Dumitru and Kindermans, Pieter-Jan and Kim, Been},
+  title     = {A benchmark for interpretability methods in deep neural networks},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {32},
+  year      = {2019}
+}
+
+% Checked: KOPS (Konstanz) / arXiv 1909.07082. Pages omitted: KOPS gives 4321-4325, a citing paper
+% 4197-4201; the DOI identifies the paper.
+@inproceedings{schlegel2019towards,
+  author    = {Schlegel, Udo and Arnout, Hiba and El-Assady, Mennatallah and Oelke, Daniela and Keim, Daniel A.},
+  title     = {Towards a rigorous evaluation of {XAI} methods on time series},
+  booktitle = {Proc. IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)},
+  year      = {2019},
+  doi       = {10.1109/ICCVW.2019.00516}
+}
+
+% Checked: arXiv 2009.07896 / DBLP (11 authors, shortened here to the first author, IEEE style).
+@misc{kokhlikyan2020captum,
+  author       = {Kokhlikyan, Narine and others},
+  title        = {Captum: A unified and generic model interpretability library for {PyTorch}},
+  howpublished = {arXiv:2009.07896},
+  year         = {2020}
+}
